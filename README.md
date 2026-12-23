@@ -21,7 +21,7 @@ Implements the following assignment brief:
 ### Core Features
 - Hybrid **chunking** strategy (sentence + newline + bullet aware)
 - **In-memory embedding store** for semantic retrieval (upgrade-ready for vector DBs)
-- **Answer generation** using Groq OSS models (`openai/gpt-oss-120b`, `llama-3.3-70b`, `mixtral-8x7b`)
+- **Answer generation** using Groq OSS models (`openai/gpt-oss-120b`, `openai/gpt-oss-20b`)
 - **Extractive fallback** when no API key is provided
 - Streamlit-based **interactive interface** for upload, retrieval, and querying
 - Built-in **latency metrics** and debug views for analysis

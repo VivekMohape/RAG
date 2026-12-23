@@ -17,7 +17,7 @@ GROQ_KEY = st.sidebar.text_input(
 # Model selection for Groq
 groq_model = st.sidebar.selectbox(
     "Groq Model",
-    ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "mixtral-8x7b-32768"],
+    ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
     help="Select which Groq model to use for answer generation"
 )
 
